@@ -36,6 +36,12 @@
             margin-bottom: 12px;
             color: #111;
         }
+        h3 {
+            font-size: 17px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+            color: #222;
+        }
         p, li {
             font-size: 15px;
             margin-bottom: 12px;
@@ -72,7 +78,10 @@
         <h1>Privacy Policy</h1>
         <p class="last-updated">Last updated: April 25, 2026</p>
 
-        <p>Mevo Studios ("we", "our", or "us") built the <strong>Investment Goals</strong> app. This Privacy Policy explains how information is collected, used, and disclosed when you use our app.</p>
+        <p>Mevo Studios LLC ("we", "our", or "us") built the <strong>Investment Goals</strong> app. This Privacy Policy explains how information is collected, used, and disclosed when you use our app.</p>
+
+        <h2>Your Consent</h2>
+        <p>By downloading, installing, or using the Investment Goals app, you agree to the collection and use of information as described in this Privacy Policy. If you do not agree with this policy, please do not use the app.</p>
 
         <h2>Information We Do Not Collect</h2>
         <p>Investment Goals does not collect, store, or transmit any personal information to our servers. We do not operate any servers or databases. Specifically:</p>
@@ -87,23 +96,30 @@
         <h2>Data Stored on Your Device</h2>
         <p>All investment data you enter (symbols, quantities, goals, priorities) is stored locally on your device using JSON files and UserDefaults. This data never leaves your device and is not accessible to us or any third party. If you delete the app, this data is permanently removed.</p>
 
-        <h2>Third-Party Services</h2>
-        <p>The app uses the following third-party services:</p>
+        <h2>Data Retention</h2>
+        <p>Since all user data is stored locally on your device, we do not retain any of your data on external servers. Your data persists only as long as the app is installed on your device. Uninstalling the app permanently deletes all locally stored data. We have no ability to recover your data after deletion.</p>
 
-        <h3 style="font-size:17px; margin-top:20px; margin-bottom:8px;">Google AdMob</h3>
-        <p>We display advertisements through Google AdMob to support the free version of the app. AdMob may collect and use certain data to serve personalized or non-personalized ads, including:</p>
+        <h2>Third-Party Services</h2>
+        <p>The app uses the following third-party services that may collect information as described below:</p>
+
+        <h3>Google AdMob</h3>
+        <p>We display banner and interstitial advertisements through Google AdMob to support the free version of the app. AdMob may collect and use certain data to serve personalized or non-personalized ads, including:</p>
         <ul>
             <li>Device identifiers (e.g., Advertising ID)</li>
             <li>IP address</li>
             <li>General location (derived from IP address)</li>
             <li>App usage and ad interaction data</li>
         </ul>
+        <p>AdMob also uses Apple's <strong>SKAdNetwork</strong> framework for ad attribution purposes. SKAdNetwork provides aggregated, non-personally-identifiable conversion data to advertising networks without revealing any user-level or device-level information.</p>
         <p>You can opt out of personalized advertising by adjusting your device settings under <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>. For more information, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
 
-        <h3 style="font-size:17px; margin-top:20px; margin-bottom:8px;">In-App Purchases</h3>
+        <h3>Google User Messaging Platform (UMP)</h3>
+        <p>The app includes the Google User Messaging Platform SDK, which may be used to present consent forms to users in regions that require it (such as the European Economic Area under GDPR). This SDK helps manage ad personalization consent preferences. For more information, see <a href="https://developers.google.com/admob/ump" target="_blank" rel="noopener">Google's UMP documentation</a>.</p>
+
+        <h3>In-App Purchases</h3>
         <p>The app offers a one-time in-app purchase to remove all advertisements. This transaction is processed entirely by Apple through the App Store. We do not collect or have access to any payment or billing information.</p>
 
-        <h3 style="font-size:17px; margin-top:20px; margin-bottom:8px;">Financial Data APIs</h3>
+        <h3>Financial Data APIs</h3>
         <p>The app fetches live price data from:</p>
         <ul>
             <li><strong>CoinGecko API</strong> — for cryptocurrency prices</li>
@@ -111,19 +127,39 @@
         </ul>
         <p>These requests contain only the stock symbols or coin identifiers you have added. No personal information is sent to these services.</p>
 
-        <h3 style="font-size:17px; margin-top:20px; margin-bottom:8px;">Firebase</h3>
-        <p>The app uses Firebase for configuration purposes. Firebase may collect certain technical data such as device type and operating system version. For more information, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's Privacy Documentation</a>.</p>
+        <h3>Firebase</h3>
+        <p>The app uses Firebase for configuration purposes. Firebase may collect certain technical data such as device type, operating system version, and app instance identifiers. This data is used solely for app functionality and is not used for advertising or tracking purposes. For more information, see <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's Privacy Documentation</a>.</p>
+
+        <h2>Do Not Track</h2>
+        <p>The Investment Goals app does not independently track users across third-party websites or services. We honor Apple's App Tracking Transparency framework. If you have disabled tracking on your device via <strong>Settings &gt; Privacy &amp; Security &gt; Tracking</strong>, third-party ad services such as AdMob will serve only non-personalized ads.</p>
+
+        <h2>Your Rights</h2>
+
+        <h3>California Residents (CCPA)</h3>
+        <p>If you are a California resident, you have the right to:</p>
+        <ul>
+            <li>Know what personal information is collected about you.</li>
+            <li>Request deletion of your personal information.</li>
+            <li>Opt out of the sale of your personal information.</li>
+        </ul>
+        <p>We do not sell personal information. Since all user data is stored locally on your device and we do not collect personal information on our servers, there is no data for us to disclose or delete. To remove all app data, simply uninstall the app. To opt out of personalized advertising by AdMob, adjust your device tracking settings as described above.</p>
+
+        <h3>European Economic Area Residents (GDPR)</h3>
+        <p>If you are located in the European Economic Area, you have the right to access, correct, or delete your personal data, as well as the right to restrict or object to processing. Since we do not collect or store personal data on our servers, these rights are effectively managed through your device. You may delete all app data by uninstalling the app, and you may control ad personalization through your device's privacy settings. The Google User Messaging Platform may present a consent form to manage your ad preferences where required by law.</p>
+
+        <h3>International Users</h3>
+        <p>The Investment Goals app is available worldwide. By using the app, you understand that certain third-party services (Google AdMob, Firebase, CoinGecko, Yahoo Finance) may process data in countries other than your own. These services maintain their own privacy policies governing the transfer and processing of data.</p>
 
         <h2>Children's Privacy</h2>
-        <p>Investment Goals is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, please contact us so we can take appropriate action.</p>
+        <p>Investment Goals is not directed at children under the age of 13 (or the applicable age of consent in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal information through the app, please contact us so we can take appropriate action.</p>
 
         <h2>Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date. We encourage you to review this page periodically.</p>
+        <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date. We encourage you to review this page periodically. Your continued use of the app after changes are posted constitutes your acceptance of the revised policy.</p>
 
         <div class="contact">
             <h2>Contact Us</h2>
             <p>If you have any questions or concerns about this Privacy Policy, please contact us at:</p>
-            <p><strong>Mevo Studios</strong><br>
+            <p><strong>Mevo Studios LLC</strong><br>
             Email: <a href="mailto:mevostudios@gmail.com">mevostudios@gmail.com</a></p>
         </div>
     </div>
